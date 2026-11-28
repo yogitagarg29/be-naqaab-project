@@ -169,8 +169,6 @@ GROQ_API_KEY=your_groq_api_key
 TAVILY_API_KEY=your_tavily_api_key
 ```
 
-Keep these keys private. Do not upload `.env.local` to GitHub.
-
 ### 4. Start the Development Server
 
 ```bash
@@ -234,7 +232,6 @@ Some features that can be explored in future versions include:
 **Developed by:**
 
 - Yogita Garg
-- Neha Goyal
 
 **Institution:** JECRC University, Jaipur  
 **Department:** Computer Science and Engineering
